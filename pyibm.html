@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>pyIBM | Laura A. Miller, Mathematical Biologist</title>
-<meta name="description" content="pyIBM, open-source Python code for the immersed boundary method in two dimensions: flexible and moving structures in a viscous fluid, with IB2d-style input files, sixteen worked examples, and three tutorials.">
+<meta name="description" content="pyIBM, open-source Python code for the immersed boundary method in two dimensions: flexible and moving structures in a viscous fluid, with IB2d-style input files, seventeen worked examples, and three tutorials.">
 <meta property="og:title" content="pyIBM | Laura A. Miller, Mathematical Biologist">
-<meta property="og:description" content="pyIBM, open-source Python code for the immersed boundary method in two dimensions: flexible and moving structures in a viscous fluid, with IB2d-style input files, sixteen worked examples, and three tutorials.">
+<meta property="og:description" content="pyIBM, open-source Python code for the immersed boundary method in two dimensions: flexible and moving structures in a viscous fluid, with IB2d-style input files, seventeen worked examples, and three tutorials.">
 <meta property="og:image" content="https://fairyflies9.github.io/img/share.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -61,6 +61,10 @@
 <section><div class="wrap">
   <h2>Examples</h2>
   <p class="lead">Each example runs with one command and has a README with the physics, the parameters, and the numbers to expect next to its reference. Some reproduce their reference closely, some only in part, and a few are demonstrations. Each one says which.</p>
+  <figure class="pics" style="margin:22px 0 6px">
+    <img src="img/pyibm-dimer-swimmer.jpg" width="1600" height="900" alt="pyIBM simulation of a two-disc swimmer at Reynolds numbers 8 and 40. Top: the vorticity around the two discs after twelve strokes, with a faint outline of where each swimmer started. Bottom: the flow averaged over one stroke. Right: the distance swum, which goes one way at Reynolds number 8 and the other way at 40." style="height:auto;object-fit:contain;background:#0b0f17">
+    <figcaption><b>New in December 2026: a two-disc swimmer.</b> Two discs move apart and together. The stroke looks the same run backwards, so in a very viscous fluid the pair would go nowhere. Once the fluid has some inertia it swims, and the Reynolds number decides which disc leads: the small one at Re 8 and the large one at Re 40. The discs and the stroke are those of Dombrowski, Nguyen &amp; Klotsa (2022). In the code each disc is a ring of target points, and a short Python hook refits the targets to the body at every step, so they hold the shape and drive the stroke without holding the swimmer in place. This one is a demonstration. Its README gives what we measured and says what has not converged (<a href="https://github.com/fairyflies9/pyIBM/tree/main/examples/dimer_swimmer">dimer_swimmer</a>).</figcaption>
+  </figure>
   <div class="cards">
     <div class="card"><img src="img/pyibm-cylinder.jpg" alt="pyIBM simulation of the vortex street behind a circular cylinder at Reynolds number 100" style="object-fit:contain;background:#0b0f17"><div class="body"><div class="kicker">Vortex street</div><h3>Flow past a cylinder</h3><p>A ring of target points in a stream at Reynolds numbers 100 and 200, against Lai &amp; Peskin (2000). The shedding frequency, drag, and lift come out 7 to 9&nbsp;% above theirs. About half of that comes from our narrower box, and it is not yet a converged reproduction.</p><a class="more" href="https://github.com/fairyflies9/pyIBM/tree/main/examples/cylinder_wake">cylinder_wake</a></div></div>
     <div class="card"><img src="img/pyibm-clap.jpg" alt="Two rigid wings flinging apart in pyIBM, with the vortices they shed, early in the fling (top) and at the end (bottom)" style="object-fit:contain;background:#0b0f17"><div class="body"><div class="kicker">Tiny insects</div><h3>Clap and fling</h3><p>Two wings fling apart at Reynolds numbers 8 and 128, the case of Miller &amp; Peskin (2005). The force peaks and troughs fall within 0.03 of the stroke of where the paper has them. At Re 128 the peaks during rotation are 36 to 42&nbsp;% high, because our wings start 4.3 grid cells apart instead of 10.</p><a class="more" href="https://github.com/fairyflies9/pyIBM/tree/main/examples/clap_and_fling">clap_and_fling</a></div></div>
@@ -88,7 +92,7 @@
       </ul>
       <h3 style="margin-top:16px">Demonstrations</h3>
       <ul>
-        <li>A swimming filament (<a href="https://github.com/fairyflies9/pyIBM/tree/main/examples/swimmer">swimmer</a>), an elastic ring falling in a box (<a href="https://github.com/fairyflies9/pyIBM/tree/main/examples/sedimenting_ring">sedimenting_ring</a>), and a rubber band relaxing to a circle (<a href="https://github.com/fairyflies9/pyIBM/tree/main/examples/rubberband">rubberband</a>).</li>
+        <li>A swimming filament (<a href="https://github.com/fairyflies9/pyIBM/tree/main/examples/swimmer">swimmer</a>), a two-disc swimmer that changes direction with the Reynolds number (<a href="https://github.com/fairyflies9/pyIBM/tree/main/examples/dimer_swimmer">dimer_swimmer</a>), an elastic ring falling in a box (<a href="https://github.com/fairyflies9/pyIBM/tree/main/examples/sedimenting_ring">sedimenting_ring</a>), and a rubber band relaxing to a circle (<a href="https://github.com/fairyflies9/pyIBM/tree/main/examples/rubberband">rubberband</a>).</li>
       </ul>
     </div>
   </div>
@@ -150,7 +154,7 @@
       <li><a href="https://equiphysics.github.io/">Free tools and lessons</a></li>
       <li><a href="https://equiphysics.github.io/web-apps/">Horse Gait Lab</a> · <a href="https://equiphysics.github.io/web-apps/heart/">Horse Heart Lab</a></li>
     </ul>
-    <div class="small">Updated November 2026.</div>
+    <div class="small">Updated December 2026.</div>
     <button class="theme-btn" type="button" id="themeBtn">Light / dark</button>
   </div>
 </div></footer>
